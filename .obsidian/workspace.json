@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "02e781b2f377dd57",
+    "type": "split",
+    "children": [
+      {
+        "id": "38917c035a2b3bbe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a57984cc450ccd99",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6887eaebbfc47517",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f71962ebf3fabfd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abb359fd64ac8bc9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a8af02194d37d52c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e3606f42100d037a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a53c141d2aab4e64",
+    "type": "split",
+    "children": [
+      {
+        "id": "75e4d282787a918d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc1d7e97f214eb0e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "cbd70fa24571221f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "15b1c49a826df40e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "978a5823797e23a9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f7ec42afe3dedd5d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a57984cc450ccd99",
+  "lastOpenFiles": [
+    "docs/Generated/ClassicModels Code Documentation.md",
+    "docs/Generated/app__models__PurchaseModel.md",
+    "docs/Generated/app__controllers__RoleController.md",
+    "docs/Generated/app__controllers__OrderController.md",
+    "docs/Generated/app__models__UserModel.md",
+    "docs/Generated/app__controllers__RoleMenuController.md",
+    "docs/Generated/app__controllers__CustomerController.md",
+    "docs/Generated/app__controllers__AuthControllers.md",
+    "public/uploads/products/9f7aab49a19f017110a8557343e50566.png",
+    "public/uploads/products/1a8e0cb53ee5d995ffc111b57ef76af9.png",
+    "docs/Generated/app__core__Database.md",
+    "docs/Generated/app__models__UserAccountModel.md",
+    "docs/Generated/app__models__ShoppingModel.md",
+    "docs/Generated/app__models__RolePermissionModel.md",
+    "docs/Generated/app__models__RoleModel.md",
+    "docs/Generated/app__models__RoleMenuModel.md",
+    "docs/Generated/app__models__ProductModel.md",
+    "docs/Generated/app__models__OrderModel.md",
+    "docs/Generated/app__models__MenuModel.md",
+    "docs/Generated/app__models__MenuManagementModel.md",
+    "docs/Generated/app__models__CustomerModel.md",
+    "docs/Generated/app__controllers__UserAccountController.md",
+    "docs/Generated/app__controllers__ShoppingController.md",
+    "docs/Generated/app__controllers__PurchaseController.md",
+    "docs/Generated/app__controllers__ProductController.md",
+    "docs/Generated/app__controllers__MenuController.md",
+    "docs/Generated",
+    "docs",
+    "Generate-ObsidianDocs.ps1",
+    "app/core/Generate-ObsidianDocs.ps1"
+  ]
+}

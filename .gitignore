@@ -1,0 +1,14 @@
+# Environment files
+.env
+.env.local
+# Logs and temporary files
+*.log
+*.tmp
+# Dependencies (if reinstallable)
+/vendor/
+/node_modules/
+# Operating system and backup files
+Thumbs.db
+.DS_Store
+*.bak
+*.zip
