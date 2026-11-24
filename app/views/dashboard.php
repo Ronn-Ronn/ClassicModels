@@ -186,7 +186,9 @@ $name = htmlspecialchars(
 
     <main class="main-content">
 
-        <h1>Dashboard</h1>
+        <h1>ClassicModels Management System</h1>
+        <p>Welcome to the ClassicModels MVC Application.</p>
+
 
         <?php if (!empty($menuError)): ?>
 
